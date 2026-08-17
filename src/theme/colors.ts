@@ -1,36 +1,38 @@
 // Палитра приложения. Это единственный файл, где должны жить цветовые значения —
 // компоненты и экраны берут цвета только отсюда, магические hex-коды в JSX запрещены.
 //
-// ВАЖНО: при старте нового приложения из шаблона поменяй accent (и, если нужно,
-// background/surface) на свои — дизайн не должен повторяться от приложения к приложению,
-// даже если тема совпадает.
+// Акцент — приглушённый сливово-розовый (rosewood) #804275, hue ~311°. Выбран
+// сверкой с DESIGN_REGISTRY.md по наибольшему свободному разрыву в реестре
+// акцентных оттенков портфеля (между QuietMind 293° и DreamNotes 328°),
+// заметно менее насыщенный, чем оба соседа. Фон — тёплый мальвовый
+// off-white, не холодный лавандовый (QuietMind) и не тёмный (DreamNotes).
 
 export const light = {
-  background: "#FFFFFF",
-  backgroundAlt: "#FAFAFA",
+  background: "#FBF6F8",
+  backgroundAlt: "#F5EDF1",
   surface: "#FFFFFF",
-  surfaceAlt: "#F2F2F2",
-  border: "#E5E5E5",
-  ink: "#1A1A1A",
-  inkMuted: "#6B6B6B",
-  inkFaint: "#A3A3A3",
+  surfaceAlt: "#F3E9EE",
+  border: "#E6D7DE",
+  ink: "#2B1F26",
+  inkMuted: "#7A6670",
+  inkFaint: "#B3A0AA",
   onAccent: "#FFFFFF",
-  accent: "#2F5DFF",
-  danger: "#E5484D",
+  accent: "#804275",
+  danger: "#D14343",
   success: "#2E9E5B",
 };
 
 export const dark = {
-  background: "#0E0E10",
-  backgroundAlt: "#141416",
-  surface: "#1B1B1E",
-  surfaceAlt: "#232326",
-  border: "#2C2C30",
-  ink: "#F2F2F2",
-  inkMuted: "#A3A3A9",
-  inkFaint: "#6B6B72",
+  background: "#1C1418",
+  backgroundAlt: "#241A1F",
+  surface: "#2A1E24",
+  surfaceAlt: "#33252C",
+  border: "#40303A",
+  ink: "#F5EDF1",
+  inkMuted: "#C7B3BE",
+  inkFaint: "#8F7883",
   onAccent: "#FFFFFF",
-  accent: "#5B7CFF",
+  accent: "#B36AA3",
   danger: "#FF6B6F",
   success: "#3FBE79",
 };

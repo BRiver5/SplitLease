@@ -14,9 +14,9 @@ const fs = require("fs");
 const path = require("path");
 const zlib = require("zlib");
 
-const ACCENT = { r: 0x2f, g: 0x5d, b: 0xff };
-const SECONDARY = { r: 0x1a, g: 0x1a, b: 0x1a };
-const BACKGROUND = { r: 0xff, g: 0xff, b: 0xff };
+const ACCENT = { r: 0x80, g: 0x42, b: 0x75 };
+const SECONDARY = { r: 0x2b, g: 0x1f, b: 0x26 };
+const BACKGROUND = { r: 0xfb, g: 0xf6, b: 0xf8 };
 
 const ASSETS_DIR = path.join(__dirname, "..", "assets");
 

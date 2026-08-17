@@ -5,12 +5,35 @@ import type { SQLiteDatabase } from "expo-sqlite";
 // применённой ступени, миграции применяются последовательно от текущего значения.
 const migrations: string[] = [
   `
-  -- Миграция 1 — пример. Замени "items" на реальные сущности приложения
-  -- и удали этот комментарий вместе с примером ниже.
-  CREATE TABLE IF NOT EXISTS items (
+  CREATE TABLE IF NOT EXISTS rooms (
     id TEXT PRIMARY KEY NOT NULL,
-    title TEXT NOT NULL,
+    name TEXT NOT NULL,
+    weight REAL NOT NULL,
     created_at TEXT NOT NULL
+  );
+
+  CREATE TABLE IF NOT EXISTS roommates (
+    id TEXT PRIMARY KEY NOT NULL,
+    name TEXT NOT NULL,
+    room_id TEXT NOT NULL REFERENCES rooms(id),
+    color TEXT NOT NULL,
+    move_in_date TEXT NOT NULL,
+    move_out_date TEXT,
+    created_at TEXT NOT NULL
+  );
+
+  CREATE TABLE IF NOT EXISTS periods (
+    id TEXT PRIMARY KEY NOT NULL,
+    label TEXT NOT NULL,
+    start_date TEXT NOT NULL,
+    end_date TEXT NOT NULL,
+    total_rent REAL NOT NULL,
+    created_at TEXT NOT NULL
+  );
+
+  CREATE TABLE IF NOT EXISTS app_settings (
+    key TEXT PRIMARY KEY NOT NULL,
+    value TEXT NOT NULL
   );
   `,
 ];
